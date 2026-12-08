@@ -14,13 +14,13 @@ SENSE is a conversational AI companion that listens, thinks and speaks — with 
 
 My name is Mario, and I'm passionate about electronics, embedded systems, industrial design, and artificial intelligence.
 
-For the Autodesk University 2027 Product Challenge, I wanted to design something that feels like a real product rather than a traditional Arduino prototype. The result is SENSE v0.1: a compact AI-powered wearable companion that combines computer vision, environmental sensing, and an intuitive OLED interface into a single portable device.
+For the Autodesk University 2027 Product Challenge, I wanted to design something that feels like a real product rather than a traditional Arduino prototype. The result is SENSE v0.1: a conversational AI companion built on the Arduino UNO Q — a voice interface that listens, thinks and speaks.
 
 The idea started with a simple question:
 
-> What if a wearable device could understand its surroundings instead of simply measuring them?
+> What if a device could understand its surroundings instead of simply measuring them?
 
-SENSE is being designed entirely in Autodesk Fusion, using the Arduino UNO Q as its computing platform and a fully parametric mechanical workflow suitable for rapid prototyping and future manufacturing.
+SENSE runs on the Arduino UNO Q as its computing platform, with a software architecture built for a real product: a complete voice pipeline, an on-device brain, and a cloud brain as an optional upgrade.
 
 With SENSE v0.1 the project took its biggest leap yet: SENSE now has a voice.
 
@@ -39,7 +39,7 @@ I wanted to explore something different:
 - **A voice assistant that can run fully on-device** — local wake word, local speech recognition, local language model, local speech synthesis.
 - **An optional cloud brain** — when you want better answers, a cloud LLM can take over with a single environment variable, and the system falls back to the local model automatically if the connection drops.
 - **Native Italian voice** — the assistant thinks and speaks Italian, not "English AI translated on the fly".
-- **Real product feel, not a breadboard demo** — an OLED interface, a personality, a wake word, a stop command, and latency low enough to feel like a conversation.
+- **Real product feel, not a breadboard demo** — a personality, a wake word, a stop command, and latency low enough to feel like a conversation.
 
 SENSE is aimed at makers, engineers, students and professionals who want to see how a complete, production-style voice pipeline fits inside a single Arduino board.
 
@@ -51,40 +51,34 @@ SENSE is aimed at makers, engineers, students and professionals who want to see 
 
 The heart of SENSE is the Arduino UNO Q, a powerful AI development board that combines a Qualcomm QRB2210 application processor with an STM32U585 real-time microcontroller.
 
-**Hardware**
+**Hardware (v0.1)**
+
+Everything v0.1 needs to talk — nothing more:
 
 - **Arduino UNO Q (ABX00162)** — the computing platform: Qualcomm QRB2210 application processor running Linux + STM32U585 real-time microcontroller.
 - **USB microphone** — audio capture, opened directly on ALSA (hw:V8S,0) for the lowest possible capture latency.
-- **Generic Bluetooth speaker** — A2DP audio output, managed through BlueZ/PipeWire with automatic reconnection.
-- **1.3" SH1107 OLED display (128×64)** — the visual interface, driven by the STM32 side.
-- **LSM6DSO 6-axis IMU · SHT41 temperature & humidity · SGP41 air quality · USB camera module · LRA haptic motor · rechargeable Li-Po battery** — the sensing and feedback layer of the wearable.
-- **Enclosure designed in Autodesk Fusion** — parametric, M3 standoffs, battery compartment, camera mount, USB-C docking opening, lanyard attachment.
+- **Generic Bluetooth speaker** — A2DP audio output, managed through BlueZ/PipeWire.
+- **Monitor** — the display used during the development session.
+- **USB-C hub** — connecting the peripherals to the board.
 
 **Software & AI services**
 
 - **Arduino IDE / VS Code Arduino extension** — firmware for the STM32 microcontroller.
-- **Whisper** — local automatic speech recognition (ASR).
+- **Vosk** — local streaming speech recognition, used for the wake word and the first-pass ASR.
+- **Whisper** — local automatic speech recognition (ASR) as a safety net.
 - **Piper TTS** — local text-to-speech with the Italian voice it_IT-riccardo-x_low at 16 kHz.
 - **qwen2.5-1.5b-instruct (Q4_K_M GGUF)** — the local language model, served by llama.cpp on the UNO Q's Linux side.
 - **Google AI Studio / Gemini API** — the optional cloud LLM for the demo, with automatic fallback to the local model.
 - **Hugging Face Model Library** — where the open models come from.
 - **PipeWire / BlueZ / WirePlumber** — the audio graph and Bluetooth stack.
-- **Autodesk Fusion** — mechanical design of the enclosure and internal assembly.
 
 ---
 
 ## [How it works?]
 
-The system is split across the two processors of the UNO Q, exactly like a real product:
+Everything runs on the Linux side of the UNO Q: the QRB2210 owns the entire AI voice pipeline — audio capture, voice activity detection, wake word, ASR, LLM, TTS and Bluetooth playback. The STM32U585 real-time side stays free for low-level hardware; the firmware shipped in the repository drives display, sensors and buttons over the Arduino Router Bridge whenever they get wired in.
 
-- **The STM32U585 (real-time side)** owns the OLED display, buttons, and low-level hardware. It talks to the Linux side over the Arduino Router Bridge (RPC with timeouts and keepalive).
-- **The QRB2210 (Linux side)** runs the entire AI voice pipeline: audio capture, voice activity detection, wake word, ASR, LLM, TTS and Bluetooth playback.
-
-Sensor and vision data are fused and presented through three complementary outputs:
-
-- **OLED** for visual information,
-- **haptic motor** for silent notifications,
-- **speaker** for voice — now the star of the show.
+The whole interaction happens through one output: **voice, out loud through the Bluetooth speaker.**
 
 **A single turn of conversation flows through six stages:**
 
@@ -103,38 +97,15 @@ Everything is designed to remain useful without cloud connectivity: local proces
 
 ---
 
-## [Mechanical Design]
-
-The enclosure is one of the most important parts of the project.
-
-Rather than creating a simple box, the internal architecture is being developed around the real STEP model of the Arduino UNO Q imported into Autodesk Fusion.
-
-Current mechanical features include:
-
-- Parametric enclosure
-- Internal M3 mounting standoffs
-- Dedicated battery compartment
-- OLED support frame
-- Camera alignment mount
-- USB-C reinforced docking opening
-- Sensor ventilation channels
-- Integrated lanyard attachment for backpacks, badges, or keychains
-
-The entire assembly is designed to be manufacturable using 3D printing for prototyping and adaptable for future injection molding.
-
----
-
 ## [AI + Human interaction]
-
-**Environmental awareness** — Temperature, humidity and air quality summarized into clear information.
-
-**Computer vision** — AI identifies objects and provides contextual information through the OLED display.
 
 **Voice conversation** — Say "SENSE", ask in Italian, and get a spoken answer through the Bluetooth speaker — locally or in the cloud.
 
-**Silent feedback** — Haptic patterns notify the user without requiring visual attention.
+**Private by design** — with no cloud key configured, the assistant runs entirely on-device: no account, no data leaving the board.
 
-**Portable by design** — Rechargeable via USB-C and designed to be carried or worn anywhere.
+**Fast enough to feel natural** — an acceptance beep the moment it hears "SENSE", answers that start while the model is still generating, and a stop command that cuts everything in a fraction of a second.
+
+**One board, one file** — the entire pipeline lives in a single Python server next to the firmware, so the whole system is easy to read, change and re-deploy.
 
 ---
 
@@ -148,26 +119,25 @@ SENSE v0.1 is currently progressing through the following stages:
 - Hybrid local/cloud LLM with automatic fallback.
 - Boot-to-listening in seconds via a systemd user service, with the Bluetooth speaker coming up as the default sink (WirePlumber `main-embedded` profile).
 - Stop hardened at socket level: no blocked turns, no ghost fallback requests.
-- OLED UI, Fusion enclosure, sensor suite.
 
 **In progress**
 - Latency round two: reducing ASR and time-to-first-audio.
 - Bluetooth session hardening: one persistent connection, no reconnect loops with speakers that announce their own status.
 
 **Next**
-- Enclosure refinement and the first fully functional prototype.
+- Sensors, display and enclosure integrated around the board for the next revision.
 
 **The vision**
 
-SENSE is intended to become more than a wearable sensor — it is a compact AI companion that bridges digital intelligence and the physical world through thoughtful industrial design, accessible interaction, and the powerful capabilities of the Arduino UNO Q.
+SENSE is intended to become more than a voice demo — it is a compact AI companion that bridges digital intelligence and the physical world through thoughtful design, accessible interaction, and the powerful capabilities of the Arduino UNO Q.
 
 ---
 
 ## [Conclusion]
 
-SENSE v0.1 is more than a wearable gadget — it's an exploration of how artificial intelligence, industrial design, and embedded electronics can come together in a compact everyday product.
+SENSE v0.1 is more than a gadget — it's an exploration of how artificial intelligence and embedded electronics can come together in a compact everyday product.
 
-The next stages will focus on refining the enclosure and bringing the first fully functional prototype to life using Autodesk Fusion and Arduino UNO Q.
+The next stages will focus on integrating the sensor suite, the display and an enclosure designed around the Arduino UNO Q.
 
 ---
 
@@ -179,7 +149,7 @@ The whole project is open source (MIT license):
 
 It contains:
 
-- the **STM32 firmware** (OLED UI, sensors, buttons, piezo, UDP link to Linux),
+- the **STM32 firmware** (display UI, sensors, buttons, piezo, UDP link to Linux),
 - the complete **Python voice server** — `sense_server.py`, the entire pipeline in a single file,
 - the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp).
 
