@@ -38,6 +38,10 @@ dump_bom.py
 gen_release.py
 scratch_audit.py
 
+# --- sketch di test: non parte del firmware rilasciato ---
+firmware/MIC_AI_TEST/
+firmware/OLED_TEST/
+
 # --- lock / backup / temporanei ---
 *.lck
 *.bak
