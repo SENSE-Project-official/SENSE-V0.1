@@ -31,6 +31,7 @@ SENSE_V02_final.png
 
 # --- immagini generate di prova (non pubblicate) ---
 Gemini_Generated_Image_*
+logo_onde_backup.png
 
 # --- script di fix / diagnostica / generazione PCB (non necessari) ---
 fix_stage*.py

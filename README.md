@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="immagini_progetto/logo.png" alt="SENSE logo" width="150">
+  <img src="immagini_progetto/logo.jpeg" alt="SENSE logo" width="200">
 </p>
 
 # SENSE v0.1
