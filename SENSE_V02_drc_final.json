@@ -1,0 +1,4035 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-04T17:53:03",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "SENSE_V02.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 1 [DRV_REG_1V8] di C_REG su F.Cu",
+                    "pos": {
+                        "x": 27.05,
+                        "y": 48.0
+                    },
+                    "uuid": "5614f693-10f2-437b-92f2-4e8900a91788"
+                },
+                {
+                    "description": "Piazzola 1 [DRV_REG_1V8] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 43.0
+                    },
+                    "uuid": "6f1be52d-8c57-4751-928c-ca71fe6a0cfa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pista [CHRG_STAT] su F.Cu, lung. 0,9267 mm",
+                    "pos": {
+                        "x": 6.9267,
+                        "y": 44.5875
+                    },
+                    "uuid": "10ab1b9b-c67e-4571-a396-10a3d6b58756"
+                },
+                {
+                    "description": "Piazzola 1 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e048d6f8-c17c-4c15-8a9b-8b410922e443"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 7 [HAP_OUT_P] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 44.5
+                    },
+                    "uuid": "32a83485-af71-486d-b3c2-8270c2383500"
+                },
+                {
+                    "description": "Piazzola PTH  1 [HAP_OUT_P] di J_MOT",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 43.5
+                    },
+                    "uuid": "085b8383-fe2a-41a3-82eb-84d6b4512d64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 9 [HAP_OUT_N] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.5
+                    },
+                    "uuid": "4c79b7c6-1da1-4cc7-b21b-90163988eadd"
+                },
+                {
+                    "description": "Piazzola PTH  2 [HAP_OUT_N] di J_MOT",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 46.04
+                    },
+                    "uuid": "f0c1b8be-3861-4ba1-8627-cf0c6f68df3b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 5 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 45.0
+                    },
+                    "uuid": "f9e14ae6-844f-444a-80be-7e25eb522a6a"
+                },
+                {
+                    "description": "Piazzola 6 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 45.0
+                    },
+                    "uuid": "d7f830a2-165f-4320-b86f-b806992eb5ce"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 10 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.0
+                    },
+                    "uuid": "c041b823-d435-4147-a262-b69d888c282f"
+                },
+                {
+                    "description": "Piazzola 6 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 45.0
+                    },
+                    "uuid": "d7f830a2-165f-4320-b86f-b806992eb5ce"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 10 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.0
+                    },
+                    "uuid": "c041b823-d435-4147-a262-b69d888c282f"
+                },
+                {
+                    "description": "Pista [+3V3] su F.Cu, lung. 1,5985 mm",
+                    "pos": {
+                        "x": 24.0072,
+                        "y": 27.9197
+                    },
+                    "uuid": "ab95db0e-7d1e-4828-bd94-e3b748f936cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 6 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 45.0
+                    },
+                    "uuid": "d7f830a2-165f-4320-b86f-b806992eb5ce"
+                },
+                {
+                    "description": "Piazzola 1 [+3V3] di C_VDD su F.Cu",
+                    "pos": {
+                        "x": 32.05,
+                        "y": 48.0
+                    },
+                    "uuid": "454a3408-e537-45e8-b484-3468d8779f75"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pista [+3V3] su B.Cu, lung. 3,4790 mm",
+                    "pos": {
+                        "x": 68.5,
+                        "y": 30.04
+                    },
+                    "uuid": "206d597e-5fdb-4e2e-971b-4cf064861517"
+                },
+                {
+                    "description": "Pista [+3V3] su B.Cu, lung. 1,6641 mm",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 30.04
+                    },
+                    "uuid": "f6e8255c-24be-4acd-81b8-847b63c83dc8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pista [VBAT] su F.Cu, lung. 0,5217 mm",
+                    "pos": {
+                        "x": 16.2717,
+                        "y": 40.07
+                    },
+                    "uuid": "92bcb9db-1d2f-4dd7-bc91-eb343a8b25b7"
+                },
+                {
+                    "description": "Piazzola 3 [VBAT] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 6.3625,
+                        "y": 43.75
+                    },
+                    "uuid": "afea42fa-7f75-4396-b40b-23ebeb71b98b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 5 [CHG_PROG] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 8.6375,
+                        "y": 41.85
+                    },
+                    "uuid": "454fb8e0-477d-4896-a004-cfafe0784b80"
+                },
+                {
+                    "description": "Piazzola 1 [CHG_PROG] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e0c418a1-a7c8-49dd-920a-5f75c63da447"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola 2 [I2C_CH4_SCL] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 43.5
+                    },
+                    "uuid": "c6d7a4ce-6d53-407e-934d-a1cca62799fa"
+                },
+                {
+                    "description": "Piazzola 15 [I2C_CH4_SCL] di IC1 su F.Cu",
+                    "pos": {
+                        "x": 38.3625,
+                        "y": 28.275
+                    },
+                    "uuid": "202e5e89-00a8-4557-ac0f-b52267f25841"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pista [I2C_CH4_SDA] su F.Cu, lung. 0,2875 mm",
+                    "pos": {
+                        "x": 38.2875,
+                        "y": 29.0
+                    },
+                    "uuid": "9049731c-180b-4991-bd64-ac7dbd76667a"
+                },
+                {
+                    "description": "Piazzola 3 [I2C_CH4_SDA] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.0
+                    },
+                    "uuid": "0ce71d82-db30-474f-ab7b-3127279c01c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola PTH  7 [D9_HAP_TRIG] di J_UNO",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 31.82
+                    },
+                    "uuid": "b16ff6b2-6208-4d01-b30e-cee5add6afb1"
+                },
+                {
+                    "description": "Piazzola 4 [D9_HAP_TRIG] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.5
+                    },
+                    "uuid": "843f1b65-13a0-4c37-973c-4f8fe543776f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Piazzola PTH  2 [+5V] di J_UNO",
+                    "pos": {
+                        "x": 12.54,
+                        "y": 24.2
+                    },
+                    "uuid": "0cd8264c-6b7a-40e8-9900-c5e3d97fc2c6"
+                },
+                {
+                    "description": "Piazzola 4 [+5V] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 8.6375,
+                        "y": 43.75
+                    },
+                    "uuid": "66f69f6f-c637-4c2a-bc8b-6b94bfb7a170"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pista [+5V] su B.Cu, lung. 2,5400 mm",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 44.54
+                    },
+                    "uuid": "ea0e1136-c042-4529-8a94-8724b5d04c7c"
+                },
+                {
+                    "description": "Pista [+5V] su F.Cu, lung. 1,2600 mm",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 10.5
+                    },
+                    "uuid": "d568c585-4db6-49c0-a0c5-294619028556"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,0343 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 32.5
+                    },
+                    "uuid": "a225b1cc-1704-44cf-8bca-22cf06ec809d"
+                },
+                {
+                    "description": "Piazzola PTH  7 [D9_HAP_TRIG] di J_UNO",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 31.82
+                    },
+                    "uuid": "b16ff6b2-6208-4d01-b30e-cee5add6afb1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,0500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 13 [I2C_CH3_SCL] di IC1 su F.Cu",
+                    "pos": {
+                        "x": 38.3625,
+                        "y": 29.575
+                    },
+                    "uuid": "997bec89-56c0-4370-8249-f5e5bb3b47f5"
+                },
+                {
+                    "description": "Via [I2C_CH4_SDA] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 29.0
+                    },
+                    "uuid": "d52d573f-af9a-4513-a515-3e6e2551bd6e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Elementi che cortocircuitano (coll CHG_PROG e GND)",
+            "items": [
+                {
+                    "description": "Piazzola 1 [CHG_PROG] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e0c418a1-a7c8-49dd-920a-5f75c63da447"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di D_FULL su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 47.0625
+                    },
+                    "uuid": "68b75302-a3c8-4126-a394-c8247676939a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,0250 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 2 [GND] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "8d327427-524d-4609-bbfb-f826e169839b"
+                },
+                {
+                    "description": "Piazzola 4 [+5V] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 8.6375,
+                        "y": 43.75
+                    },
+                    "uuid": "66f69f6f-c637-4c2a-bc8b-6b94bfb7a170"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Elementi che cortocircuitano (coll GND e CHRG_STAT)",
+            "items": [
+                {
+                    "description": "Piazzola 2 [GND] di D_CHG su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 47.0625
+                    },
+                    "uuid": "164e5d40-099e-4c2e-8b13-1b8201273e41"
+                },
+                {
+                    "description": "Piazzola 1 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e048d6f8-c17c-4c15-8a9b-8b410922e443"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,0250 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 3 [VBAT] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 6.3625,
+                        "y": 43.75
+                    },
+                    "uuid": "afea42fa-7f75-4396-b40b-23ebeb71b98b"
+                },
+                {
+                    "description": "Piazzola 2 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "af9ae7b5-23a1-480f-8d8c-ba6491f5fa01"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 1 [DRV_REG_1V8] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 43.0
+                    },
+                    "uuid": "6f1be52d-8c57-4751-928c-ca71fe6a0cfa"
+                },
+                {
+                    "description": "Piazzola 2 [I2C_CH4_SCL] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 43.5
+                    },
+                    "uuid": "c6d7a4ce-6d53-407e-934d-a1cca62799fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 2 [I2C_CH4_SCL] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 43.5
+                    },
+                    "uuid": "c6d7a4ce-6d53-407e-934d-a1cca62799fa"
+                },
+                {
+                    "description": "Piazzola 3 [I2C_CH4_SDA] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.0
+                    },
+                    "uuid": "0ce71d82-db30-474f-ab7b-3127279c01c1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0,2500 mm; reale 0,1843 mm)",
+            "items": [
+                {
+                    "description": "Piazzola PTH  7 [D9_HAP_TRIG] di J_UNO",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 31.82
+                    },
+                    "uuid": "b16ff6b2-6208-4d01-b30e-cee5add6afb1"
+                },
+                {
+                    "description": "Via [GND] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 32.5
+                    },
+                    "uuid": "a225b1cc-1704-44cf-8bca-22cf06ec809d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 3 [I2C_CH4_SDA] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.0
+                    },
+                    "uuid": "0ce71d82-db30-474f-ab7b-3127279c01c1"
+                },
+                {
+                    "description": "Piazzola 4 [D9_HAP_TRIG] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.5
+                    },
+                    "uuid": "843f1b65-13a0-4c37-973c-4f8fe543776f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 4 [D9_HAP_TRIG] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 44.5
+                    },
+                    "uuid": "843f1b65-13a0-4c37-973c-4f8fe543776f"
+                },
+                {
+                    "description": "Piazzola 5 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 28.9,
+                        "y": 45.0
+                    },
+                    "uuid": "f9e14ae6-844f-444a-80be-7e25eb522a6a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 6 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 45.0
+                    },
+                    "uuid": "d7f830a2-165f-4320-b86f-b806992eb5ce"
+                },
+                {
+                    "description": "Piazzola 7 [HAP_OUT_P] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 44.5
+                    },
+                    "uuid": "32a83485-af71-486d-b3c2-8270c2383500"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 7 [HAP_OUT_P] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 44.5
+                    },
+                    "uuid": "32a83485-af71-486d-b3c2-8270c2383500"
+                },
+                {
+                    "description": "Piazzola 8 [GND] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 44.0
+                    },
+                    "uuid": "3d67d294-715f-45f6-8827-d3ac8fe2235c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 8 [GND] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 44.0
+                    },
+                    "uuid": "3d67d294-715f-45f6-8827-d3ac8fe2235c"
+                },
+                {
+                    "description": "Piazzola 9 [HAP_OUT_N] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.5
+                    },
+                    "uuid": "4c79b7c6-1da1-4cc7-b21b-90163988eadd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance ( clearance 0,2000 mm; reale 0,1500 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 9 [HAP_OUT_N] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.5
+                    },
+                    "uuid": "4c79b7c6-1da1-4cc7-b21b-90163988eadd"
+                },
+                {
+                    "description": "Piazzola 10 [+3V3] di U_HAP su F.Cu",
+                    "pos": {
+                        "x": 33.1,
+                        "y": 43.0
+                    },
+                    "uuid": "c041b823-d435-4147-a262-b69d888c282f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0,2500 mm; reale 0,2000 mm)",
+            "items": [
+                {
+                    "description": "Piazzola 13 [I2C_CH3_SCL] di IC1 su F.Cu",
+                    "pos": {
+                        "x": 38.3625,
+                        "y": 29.575
+                    },
+                    "uuid": "997bec89-56c0-4370-8249-f5e5bb3b47f5"
+                },
+                {
+                    "description": "Via [I2C_CH4_SDA] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 29.0
+                    },
+                    "uuid": "d52d573f-af9a-4513-a515-3e6e2551bd6e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Impronta D_FULL",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 48.0
+                    },
+                    "uuid": "13f7f7c7-8270-4895-bde9-99dd149c9af9"
+                },
+                {
+                    "description": "Impronta R_PROG",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 45.5
+                    },
+                    "uuid": "3e2e8a68-c230-4fb2-a153-34e7fa234d74"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Impronta J_MOT",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 43.5
+                    },
+                    "uuid": "1d852b77-8a1f-442b-bdd3-ecf560f555b8"
+                },
+                {
+                    "description": "Impronta C_VDD",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 48.0
+                    },
+                    "uuid": "9ac62076-2060-41f1-a306-469f48291a19"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Impronta R_PROG",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 45.5
+                    },
+                    "uuid": "3e2e8a68-c230-4fb2-a153-34e7fa234d74"
+                },
+                {
+                    "description": "Impronta U_CHG",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 42.8
+                    },
+                    "uuid": "870273e6-455a-428b-be27-403f24afaf61"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Impronta D_CHG",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 48.0
+                    },
+                    "uuid": "5514b6f1-1154-4f39-abe3-441117c882f3"
+                },
+                {
+                    "description": "Impronta R_FULL",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 45.5
+                    },
+                    "uuid": "c81f1b1f-1120-437a-be99-f6e59e2da1c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Impronta U_CHG",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 42.8
+                    },
+                    "uuid": "870273e6-455a-428b-be27-403f24afaf61"
+                },
+                {
+                    "description": "Impronta R_FULL",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 45.5
+                    },
+                    "uuid": "c81f1b1f-1120-437a-be99-f6e59e2da1c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Raccordo termico alla zona incompleto (strato F.Cu; zona conteggio min raggi 2; effettivo 1)",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di U_CHG su F.Cu",
+                    "pos": {
+                        "x": 6.3625,
+                        "y": 42.8
+                    },
+                    "uuid": "2b026270-e17e-41a0-9eac-2fd08a5bbbb6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Raccordo termico alla zona incompleto (strato F.Cu; zona conteggio min raggi 2; effettivo 1)",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di U_REG su F.Cu",
+                    "pos": {
+                        "x": 22.8625,
+                        "y": 30.0
+                    },
+                    "uuid": "7e8f9282-28cb-4bac-8cba-1730084ed053"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Raccordo termico alla zona incompleto (strato F.Cu; zona conteggio min raggi 2; effettivo 1)",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Piazzola 1 [GND] di IC1 su F.Cu",
+                    "pos": {
+                        "x": 32.6375,
+                        "y": 22.425
+                    },
+                    "uuid": "5c880ca0-57d7-4472-86cb-2d982452faf3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Raccordo termico alla zona incompleto (strato F.Cu; zona conteggio min raggi 2; effettivo 1)",
+            "items": [
+                {
+                    "description": "Zona [GND] su F.Cu, priorità 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "3997ba62-fefe-4ba0-aadf-529159703df2"
+                },
+                {
+                    "description": "Piazzola 3 [GND] di IC1 su F.Cu",
+                    "pos": {
+                        "x": 32.6375,
+                        "y": 23.725
+                    },
+                    "uuid": "7de18d6b-28b0-4d05-a769-d3211d8470fb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+            "items": [
+                {
+                    "description": "Piazzola 1 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e048d6f8-c17c-4c15-8a9b-8b410922e443"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di D_CHG su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 47.0625
+                    },
+                    "uuid": "164e5d40-099e-4c2e-8b13-1b8201273e41"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+            "items": [
+                {
+                    "description": "Piazzola 2 [GND] di D_FULL su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 47.0625
+                    },
+                    "uuid": "68b75302-a3c8-4126-a394-c8247676939a"
+                },
+                {
+                    "description": "Piazzola 1 [CHG_PROG] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e0c418a1-a7c8-49dd-920a-5f75c63da447"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [I2C_CH4_SDA] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 29.0
+                    },
+                    "uuid": "d52d573f-af9a-4513-a515-3e6e2551bd6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,4500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'R 330' su F.Silkscreen",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 46.0625
+                    },
+                    "uuid": "797ebd81-4c79-4f85-8da9-0266c71dd7c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,4500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'R 330' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 46.0625
+                    },
+                    "uuid": "a6f19e9e-4581-4eb3-9e7b-16789c809229"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,4500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'PROG 2k' su F.Silkscreen",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 46.0625
+                    },
+                    "uuid": "53c2466a-1669-4dd9-a559-1f6df901f821"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,4800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'REG' su F.Silkscreen",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 50.5
+                    },
+                    "uuid": "afeeb79d-547a-45f0-ac9f-31676b671dc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,4800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'VDD' su F.Silkscreen",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 50.5
+                    },
+                    "uuid": "59be56a4-163f-4241-a4a8-3954b133b44c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5000 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'MCP73831' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 45.2
+                    },
+                    "uuid": "316b15c2-ccf8-42fb-9b1c-866edcd5c0a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'CHG' su F.Silkscreen",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 50.5
+                    },
+                    "uuid": "7adf1051-09cc-448f-8ff5-e17cbf5d9f95"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'FULL' su F.Silkscreen",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 50.5
+                    },
+                    "uuid": "201633af-2a85-48cd-a0c0-7b631318e9fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'OFF' su F.Silkscreen",
+                    "pos": {
+                        "x": 22.8,
+                        "y": 41.2
+                    },
+                    "uuid": "29849699-ea1f-4aed-9eaa-fc2fad439678"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'TI HAPTIC' su F.Silkscreen",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 40.8
+                    },
+                    "uuid": "255d7bcd-7f7c-4ff4-90d6-870014c4920d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'OUT' su F.Silkscreen",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 48.0
+                    },
+                    "uuid": "d64cbdbf-1b05-4ca0-ba17-180b77cd4e38"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'ON' su F.Silkscreen",
+                    "pos": {
+                        "x": 13.2,
+                        "y": 41.2
+                    },
+                    "uuid": "8fce6f39-cfbc-4134-bb98-a2a0b9e1cf6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'IN: 5V (UNO Q)' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 40.2
+                    },
+                    "uuid": "7b4baec7-7893-400b-81d5-5f583057e050"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '3.3V LDO' su F.Silkscreen",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 27.2
+                    },
+                    "uuid": "39a8cb27-2142-4d9b-be4f-71a76922cea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'LIPO 3.7V' su F.Silkscreen",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 51.0
+                    },
+                    "uuid": "40361289-6d3c-4670-8fb2-5f881038b597"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,5800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SPK+ (D5)' su F.Silkscreen",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 44.15
+                    },
+                    "uuid": "93ce8efb-206a-4290-9e88-975447946daf"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6000 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SENSE V02  *  ALL-IN-ONE ASSISTANT  *  2026' su F.Silkscreen",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 54.5
+                    },
+                    "uuid": "3df07d01-66e1-4426-adad-b19d88919ee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6000 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+' su F.Silkscreen",
+                    "pos": {
+                        "x": 34.8,
+                        "y": 43.15
+                    },
+                    "uuid": "8dce7dfa-bcec-46de-96e2-7571fef330d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6000 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '-' su F.Silkscreen",
+                    "pos": {
+                        "x": 34.8,
+                        "y": 45.69
+                    },
+                    "uuid": "f59ef83a-aaa1-4faf-a54e-8c9180d77abb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 46.69
+                    },
+                    "uuid": "a1f54582-8e09-4f4b-970e-2b557d4367de"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'VCC' su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 43.15
+                    },
+                    "uuid": "5a218016-14eb-4259-9b28-e6a82d59e4f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 45.69
+                    },
+                    "uuid": "7281a5d4-793d-4026-8482-f557165dca81"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'A0' su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 48.23
+                    },
+                    "uuid": "7a09e787-4194-4ea0-9944-b8f364e48a60"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 41.65
+                    },
+                    "uuid": "bfc751d6-04ab-4b91-9aaa-d62c4b85430a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 44.19
+                    },
+                    "uuid": "8d20fb83-5c09-4f06-96ad-44b90b2f6e4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 46.73
+                    },
+                    "uuid": "0a1187a0-f887-48f7-8acb-912f9b7fd2a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 49.269999
+                    },
+                    "uuid": "079e8f01-c0ad-41f6-9b9b-767b4a6cb59a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 41.65
+                    },
+                    "uuid": "fe3818d3-a15c-4091-ad6d-d29f7685f6c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 44.19
+                    },
+                    "uuid": "0d98897c-874b-4a03-9f9c-0faf08e00895"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 46.73
+                    },
+                    "uuid": "7305e647-be70-4743-b867-1614e209e1f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 49.269999
+                    },
+                    "uuid": "708be25a-2585-46a7-9c0a-f576d6039812"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6200 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'TCA9548A 8-CH I2C (0x70)' su F.Silkscreen",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 33.5
+                    },
+                    "uuid": "9766c78f-d732-4725-950e-b7cce1877e1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6400 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'MIC (ANALOG)' su F.Silkscreen",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 38.0
+                    },
+                    "uuid": "859e6e19-9937-4825-bf93-825035c88112"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '-' su F.Silkscreen",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 47.15
+                    },
+                    "uuid": "17951206-b74c-4ae8-8e38-9c39e7ba2fbe"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'DRV2605L (LRA)' su F.Silkscreen",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 38.0
+                    },
+                    "uuid": "bb1c9a89-1313-425c-90a7-632f99b01448"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SPEAKER' su F.Silkscreen",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 38.0
+                    },
+                    "uuid": "7260f378-d481-4a14-a5dc-e8c3784696e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SHT41 (CH2)' su F.Silkscreen",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 25.0
+                    },
+                    "uuid": "58a934c2-9eae-4a63-b972-42695753ef32"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'LSM6DSO IMU' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 7.6
+                    },
+                    "uuid": "34aadfd3-e621-4eb4-ac92-d9379bb72818"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SGP41 (CH3)' su F.Silkscreen",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 25.0
+                    },
+                    "uuid": "d0f2de7e-cab7-49fa-b805-b3654ce4f726"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6500 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+' su F.Silkscreen",
+                    "pos": {
+                        "x": 15.5,
+                        "y": 47.15
+                    },
+                    "uuid": "62260b13-ac5a-4c59-8531-7c88bcc5d93d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 14.34,
+                        "y": 23.849999
+                    },
+                    "uuid": "67b49620-c3b7-4757-891f-3f76e2001884"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D2' su F.Silkscreen",
+                    "pos": {
+                        "x": 14.34,
+                        "y": 26.389999
+                    },
+                    "uuid": "f1ba55e9-0ed4-4983-80c3-3adda3e9d05e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D4' su F.Silkscreen",
+                    "pos": {
+                        "x": 14.34,
+                        "y": 28.93
+                    },
+                    "uuid": "3da66301-3b16-4cef-9f54-f260216fadef"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'A0' su F.Silkscreen",
+                    "pos": {
+                        "x": 14.34,
+                        "y": 31.47
+                    },
+                    "uuid": "923bb0ac-d5e7-4be7-b04e-a94c0a007513"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SCL' su F.Silkscreen",
+                    "pos": {
+                        "x": 14.34,
+                        "y": 34.01
+                    },
+                    "uuid": "f4e7ee04-2e13-4616-a290-3d5e0fb61e86"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 54.9,
+                        "y": 27.15
+                    },
+                    "uuid": "7ced588a-d7fa-42b2-bdf1-b87939539636"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 54.9,
+                        "y": 29.689999
+                    },
+                    "uuid": "e717e252-d1df-4f86-abb8-528fdd335978"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SCL2' su F.Silkscreen",
+                    "pos": {
+                        "x": 54.9,
+                        "y": 32.229999
+                    },
+                    "uuid": "f7d578d9-0e0a-429f-8f53-eb3bd24b22c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SDA2' su F.Silkscreen",
+                    "pos": {
+                        "x": 54.9,
+                        "y": 34.769999
+                    },
+                    "uuid": "8c50de42-5fc1-4972-ad20-70db21fbac19"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 8.199999,
+                        "y": 23.849999
+                    },
+                    "uuid": "a3b0795f-6c9f-45ed-ae63-1819ef1df094"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 8.199999,
+                        "y": 26.389999
+                    },
+                    "uuid": "76a30808-4399-4d47-9739-e0ca394e83b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D3' su F.Silkscreen",
+                    "pos": {
+                        "x": 8.199999,
+                        "y": 28.93
+                    },
+                    "uuid": "d5a401f5-dfab-4a2c-938e-cd8f752de79a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D9' su F.Silkscreen",
+                    "pos": {
+                        "x": 8.199999,
+                        "y": 31.47
+                    },
+                    "uuid": "76002c0d-0b6e-4757-816b-920ca6053762"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SDA' su F.Silkscreen",
+                    "pos": {
+                        "x": 8.199999,
+                        "y": 34.01
+                    },
+                    "uuid": "e1a9fdc9-ec70-45b8-aab1-1e9834e5d0f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 9.15
+                    },
+                    "uuid": "4885c27d-ee68-4cd3-9213-abdb1277e9cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 11.69
+                    },
+                    "uuid": "5eed1939-e0c9-4e24-b6dd-350c6d4f05e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SCL1' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 14.23
+                    },
+                    "uuid": "3954c75f-a2c1-4ac3-b9b2-ff7ef2b14f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SDA1' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 16.77
+                    },
+                    "uuid": "1417757e-ca19-4a03-a955-3538d5bb989a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'INT1' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 19.31
+                    },
+                    "uuid": "c87e1dd5-db2e-43f7-bde5-8de0edbf9259"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'INT2' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 21.849999
+                    },
+                    "uuid": "af7dd6c5-55ac-4d42-a973-b093ab3d4958"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 27.15
+                    },
+                    "uuid": "633fece5-7f61-489d-b840-4c73e8352e09"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 29.689999
+                    },
+                    "uuid": "9c5f4e8d-9fcc-4437-8975-9aaf6cf81f6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SCL3' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 32.229999
+                    },
+                    "uuid": "6b4e277a-84fa-4579-b6b6-4f61f39b3152"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SDA3' su F.Silkscreen",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 34.769999
+                    },
+                    "uuid": "6037a0e2-2b05-4ed7-aa16-527bd27d8ede"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6600 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'POWER' su F.Silkscreen",
+                    "pos": {
+                        "x": 64.75,
+                        "y": 38.0
+                    },
+                    "uuid": "55029f61-db9a-459a-98ba-a713dd2dc872"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 9.9,
+                        "y": 10.15
+                    },
+                    "uuid": "030d824d-c7db-4578-a440-c0e651df8f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'UP (D2)' su F.Silkscreen",
+                    "pos": {
+                        "x": 9.9,
+                        "y": 12.69
+                    },
+                    "uuid": "2fb42899-9f75-40e3-bc91-fcab1deaa758"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'DWN (D3)' su F.Silkscreen",
+                    "pos": {
+                        "x": 9.9,
+                        "y": 15.23
+                    },
+                    "uuid": "739de464-c79e-49fd-903f-96396e2c16ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'ENT (D4)' su F.Silkscreen",
+                    "pos": {
+                        "x": 9.9,
+                        "y": 17.77
+                    },
+                    "uuid": "436de36c-0959-4b49-820b-4962d2178045"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 29.9,
+                        "y": 10.15
+                    },
+                    "uuid": "195b9f59-98be-4c2c-b81b-f3e48022805f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D-' su F.Silkscreen",
+                    "pos": {
+                        "x": 29.9,
+                        "y": 12.69
+                    },
+                    "uuid": "f36cb7b8-974f-4800-85ae-fffb02e53dd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'D+' su F.Silkscreen",
+                    "pos": {
+                        "x": 29.9,
+                        "y": 15.23
+                    },
+                    "uuid": "89f83ab9-5c8d-4720-bd1c-efe6acff4f95"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 29.9,
+                        "y": 17.77
+                    },
+                    "uuid": "f6cc1d70-a950-4197-bcb3-55fda9809fd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 46.4,
+                        "y": 10.15
+                    },
+                    "uuid": "dba1ed10-60d8-47a7-bb6e-ad32b8e230a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 46.4,
+                        "y": 12.69
+                    },
+                    "uuid": "7d8ec461-4aaf-4a53-89c4-c61b5cbdbdb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SCL0' su F.Silkscreen",
+                    "pos": {
+                        "x": 46.4,
+                        "y": 15.23
+                    },
+                    "uuid": "35c912db-b229-4b94-9908-a0769512107d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'SDA0' su F.Silkscreen",
+                    "pos": {
+                        "x": 46.4,
+                        "y": 17.77
+                    },
+                    "uuid": "b27c56b7-7b9e-41c0-8583-35e150a8d817"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'ALL-IN-ONE SMART ASSISTANT CARRIER & SENSOR HUB' su F.Silkscreen",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 4.5
+                    },
+                    "uuid": "f79654a2-cc02-49a7-b99a-f56a8d557bb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'BUTTONS' su F.Silkscreen",
+                    "pos": {
+                        "x": 11.75,
+                        "y": 7.6
+                    },
+                    "uuid": "fa2c8b25-8aaf-40ea-a33b-fffbd3d7e536"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'ARDUINO UNO Q' su F.Silkscreen",
+                    "pos": {
+                        "x": 11.75,
+                        "y": 21.0
+                    },
+                    "uuid": "9b9b99c3-02fe-4a3a-b981-4b38cf967b0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'LIPO CHARGER' su F.Silkscreen",
+                    "pos": {
+                        "x": 13.75,
+                        "y": 38.0
+                    },
+                    "uuid": "2cf5561a-4616-409c-b7f2-2914525dd4f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'USB CAMERA' su F.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 7.6
+                    },
+                    "uuid": "18b56398-fc44-401b-907c-c61319be8731"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Altezza testo fuori campo (vincoli impostazioni scheda altezza testo serigrafia alt. min 0,8000 mm; effettivo 0,6800 mm)",
+            "items": [
+                {
+                    "description": "Testo C.S. 'OLED (CH0)' su F.Silkscreen",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 7.6
+                    },
+                    "uuid": "d59e28bc-69d5-41a5-b2cd-a706d1fb7c38"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Testo C.S. 'R 330' su F.Silkscreen",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 46.0625
+                    },
+                    "uuid": "797ebd81-4c79-4f85-8da9-0266c71dd7c2"
+                },
+                {
+                    "description": "Segmento di R_FULL su F.Silkscreen",
+                    "pos": {
+                        "x": 5.265,
+                        "y": 45.727064
+                    },
+                    "uuid": "ee679fe7-40f7-4c5c-ab18-b74c400dce3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Testo C.S. 'MCP73831' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 45.2
+                    },
+                    "uuid": "316b15c2-ccf8-42fb-9b1c-866edcd5c0a5"
+                },
+                {
+                    "description": "Segmento di R_FULL su F.Silkscreen",
+                    "pos": {
+                        "x": 6.735,
+                        "y": 45.727064
+                    },
+                    "uuid": "db2a7e27-107d-46a4-9944-3f4c8a9ee76e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di R_PROG su F.Silkscreen",
+                    "pos": {
+                        "x": 8.265,
+                        "y": 45.727064
+                    },
+                    "uuid": "2940eefd-ea23-4e78-a3be-315b50d2b058"
+                },
+                {
+                    "description": "Testo C.S. 'MCP73831' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 45.2
+                    },
+                    "uuid": "316b15c2-ccf8-42fb-9b1c-866edcd5c0a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_MOT su F.Silkscreen",
+                    "pos": {
+                        "x": 34.62,
+                        "y": 44.77
+                    },
+                    "uuid": "b9a5a957-c0ca-4e62-a1e7-916b8427d74f"
+                },
+                {
+                    "description": "Testo C.S. '-' su F.Silkscreen",
+                    "pos": {
+                        "x": 34.8,
+                        "y": 45.69
+                    },
+                    "uuid": "f59ef83a-aaa1-4faf-a54e-8c9180d77abb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_MOT su F.Silkscreen",
+                    "pos": {
+                        "x": 34.62,
+                        "y": 43.5
+                    },
+                    "uuid": "78afb681-da2b-4595-883c-44033e40c7da"
+                },
+                {
+                    "description": "Testo C.S. '+' su F.Silkscreen",
+                    "pos": {
+                        "x": 34.8,
+                        "y": 43.15
+                    },
+                    "uuid": "8dce7dfa-bcec-46de-96e2-7571fef330d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 48.5,
+                        "y": 52.5
+                    },
+                    "uuid": "39ccf935-8b84-4cb1-a9ee-818b0a09609a"
+                },
+                {
+                    "description": "Testo C.S. 'SPK+ (D5)' su F.Silkscreen",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 44.15
+                    },
+                    "uuid": "93ce8efb-206a-4290-9e88-975447946daf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 67.42,
+                        "y": 40.62
+                    },
+                    "uuid": "05220466-3b53-4a7f-87c3-f53a426460eb"
+                },
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 49.269999
+                    },
+                    "uuid": "079e8f01-c0ad-41f6-9b9b-767b4a6cb59a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 67.42,
+                        "y": 40.62
+                    },
+                    "uuid": "05220466-3b53-4a7f-87c3-f53a426460eb"
+                },
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 44.19
+                    },
+                    "uuid": "8d20fb83-5c09-4f06-96ad-44b90b2f6e4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 67.42,
+                        "y": 40.62
+                    },
+                    "uuid": "05220466-3b53-4a7f-87c3-f53a426460eb"
+                },
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 46.73
+                    },
+                    "uuid": "0a1187a0-f887-48f7-8acb-912f9b7fd2a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 46.73
+                    },
+                    "uuid": "7305e647-be70-4743-b867-1614e209e1f9"
+                },
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 62.12,
+                        "y": 43.27
+                    },
+                    "uuid": "8803b256-1fa4-4c91-83c4-b10021a2f3e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 37.0
+                    },
+                    "uuid": "1c41e8a3-e226-4e3f-9f84-be04db1e6705"
+                },
+                {
+                    "description": "Testo C.S. 'SPK+ (D5)' su F.Silkscreen",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 44.15
+                    },
+                    "uuid": "93ce8efb-206a-4290-9e88-975447946daf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 51.12,
+                        "y": 36.5
+                    },
+                    "uuid": "140992ca-ec15-433e-ad2a-61de5beb8b50"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.5
+                    },
+                    "uuid": "9b3c1a7d-221b-430e-84d8-e4e57eb9c08b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Testo C.S. 'GND' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 49.269999
+                    },
+                    "uuid": "708be25a-2585-46a7-9c0a-f576d6039812"
+                },
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 62.12,
+                        "y": 43.27
+                    },
+                    "uuid": "8803b256-1fa4-4c91-83c4-b10021a2f3e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 62.12,
+                        "y": 42.0
+                    },
+                    "uuid": "db030c36-f70b-41f9-b23e-2a01afad67ba"
+                },
+                {
+                    "description": "Testo C.S. '+5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 41.65
+                    },
+                    "uuid": "fe3818d3-a15c-4091-ad6d-d29f7685f6c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Testo C.S. '+5V' su F.Silkscreen",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 44.19
+                    },
+                    "uuid": "0d98897c-874b-4a03-9f9c-0faf08e00895"
+                },
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 62.12,
+                        "y": 43.27
+                    },
+                    "uuid": "8803b256-1fa4-4c91-83c4-b10021a2f3e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_PWR su F.Silkscreen",
+                    "pos": {
+                        "x": 67.42,
+                        "y": 40.62
+                    },
+                    "uuid": "05220466-3b53-4a7f-87c3-f53a426460eb"
+                },
+                {
+                    "description": "Testo C.S. '+3V3' su F.Silkscreen",
+                    "pos": {
+                        "x": 67.24,
+                        "y": 41.65
+                    },
+                    "uuid": "bfc751d6-04ab-4b91-9aaa-d62c4b85430a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 36.5
+                    },
+                    "uuid": "5e215d6e-628b-46b9-8dd6-2e30b8e1175d"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 36.5
+                    },
+                    "uuid": "81d0de1f-a5bd-4060-a454-834a08dd9298"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 32.58
+                    },
+                    "uuid": "2fab73cf-0c34-48cb-a37d-605d84651bd9"
+                },
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 28.77
+                    },
+                    "uuid": "40e87dac-0b5a-4d44-a745-5ca2070d1597"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 28.77
+                    },
+                    "uuid": "40e87dac-0b5a-4d44-a745-5ca2070d1597"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 35.12
+                    },
+                    "uuid": "5b8a314d-31ad-48a3-b1a3-2eb3b27a966b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 53.88,
+                        "y": 28.77
+                    },
+                    "uuid": "26c2bffb-def9-4458-9b85-78c5d5bb0f37"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 32.58
+                    },
+                    "uuid": "8ebfd436-f764-44d4-b0a7-cbb306e23ba8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 53.88,
+                        "y": 28.77
+                    },
+                    "uuid": "26c2bffb-def9-4458-9b85-78c5d5bb0f37"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 35.12
+                    },
+                    "uuid": "770330d6-2401-449f-bd2a-f0bd63cbb688"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 53.8,
+                        "y": 30.04
+                    },
+                    "uuid": "231a4dd3-7aa5-4fab-a2dc-a438d163c35c"
+                },
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 53.88,
+                        "y": 28.77
+                    },
+                    "uuid": "26c2bffb-def9-4458-9b85-78c5d5bb0f37"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.5
+                    },
+                    "uuid": "9b3c1a7d-221b-430e-84d8-e4e57eb9c08b"
+                },
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 51.12,
+                        "y": 28.77
+                    },
+                    "uuid": "cf3178e9-40fb-4eef-bcdc-269b613386b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SHT su F.Silkscreen",
+                    "pos": {
+                        "x": 53.88,
+                        "y": 28.77
+                    },
+                    "uuid": "26c2bffb-def9-4458-9b85-78c5d5bb0f37"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.5
+                    },
+                    "uuid": "9b3c1a7d-221b-430e-84d8-e4e57eb9c08b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 28.77
+                    },
+                    "uuid": "40e87dac-0b5a-4d44-a745-5ca2070d1597"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 36.5
+                    },
+                    "uuid": "81d0de1f-a5bd-4060-a454-834a08dd9298"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 36.5
+                    },
+                    "uuid": "81d0de1f-a5bd-4060-a454-834a08dd9298"
+                },
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 69.88,
+                        "y": 28.77
+                    },
+                    "uuid": "e1e6af1f-c560-4c4b-aced-bd6fdf298507"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 28.77
+                    },
+                    "uuid": "40e87dac-0b5a-4d44-a745-5ca2070d1597"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 30.04
+                    },
+                    "uuid": "bf4709a6-50bf-4678-a0a6-f9046790a995"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 22.2
+                    },
+                    "uuid": "77230c6e-46bc-454d-8dd7-4884672700e2"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 9.5
+                    },
+                    "uuid": "16e84ead-6404-4600-8db3-a38fd9afbea8"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 9.5
+                    },
+                    "uuid": "8169662f-3e6a-42b7-ab1a-3007c8f2ad11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 12.04
+                    },
+                    "uuid": "f281e168-b572-4067-ac91-9507cb99ab45"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 58.5,
+                        "y": 8.5
+                    },
+                    "uuid": "1b6cdeae-d5fe-4335-b833-bd7154e653ff"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 9.5
+                    },
+                    "uuid": "8169662f-3e6a-42b7-ab1a-3007c8f2ad11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 19.5
+                    },
+                    "uuid": "4a55c8d6-7cb8-48b0-b35a-b30418301b0d"
+                },
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 42.62,
+                        "y": 11.77
+                    },
+                    "uuid": "b45a1381-960c-4f66-a9a4-0fbad2d6ff6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 42.62,
+                        "y": 19.5
+                    },
+                    "uuid": "34b04474-de54-42bc-8553-7475c448aa32"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 19.5
+                    },
+                    "uuid": "4a55c8d6-7cb8-48b0-b35a-b30418301b0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 45.38,
+                        "y": 11.77
+                    },
+                    "uuid": "0dabb156-e52a-4263-b5bd-dfa26a7ef43b"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 45.3,
+                        "y": 13.04
+                    },
+                    "uuid": "b52acd21-2961-49b2-9b7e-9f2f05fbfcc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 45.3,
+                        "y": 15.58
+                    },
+                    "uuid": "0bbbfd8a-6971-4f00-8c88-c045cbf0f2bd"
+                },
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 45.38,
+                        "y": 11.77
+                    },
+                    "uuid": "0dabb156-e52a-4263-b5bd-dfa26a7ef43b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 45.38,
+                        "y": 11.77
+                    },
+                    "uuid": "0dabb156-e52a-4263-b5bd-dfa26a7ef43b"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 45.3,
+                        "y": 18.12
+                    },
+                    "uuid": "36d75c85-7f32-412c-936a-15523837eb43"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_OLED su F.Silkscreen",
+                    "pos": {
+                        "x": 45.38,
+                        "y": 11.77
+                    },
+                    "uuid": "0dabb156-e52a-4263-b5bd-dfa26a7ef43b"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 19.5
+                    },
+                    "uuid": "4a55c8d6-7cb8-48b0-b35a-b30418301b0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 23.5
+                    },
+                    "uuid": "586b8b4b-6add-42fd-99e6-98e4c83103f2"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 23.5
+                    },
+                    "uuid": "586b8b4b-6add-42fd-99e6-98e4c83103f2"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 69.88,
+                        "y": 10.77
+                    },
+                    "uuid": "76f22a32-782a-445a-9a3a-5f4a14beb89d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 23.58
+                    },
+                    "uuid": "1ba25eb1-ee36-4e9e-970c-9a205e76001b"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 23.5
+                    },
+                    "uuid": "586b8b4b-6add-42fd-99e6-98e4c83103f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 14.58
+                    },
+                    "uuid": "dd2cb5a1-3976-407e-bf4f-631f9663d7ce"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 17.12
+                    },
+                    "uuid": "8d106a94-df16-4422-b9f0-4dd362ada192"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 19.66
+                    },
+                    "uuid": "43cab032-3b9a-4f14-b9ec-06069b30b7b7"
+                },
+                {
+                    "description": "Segmento di J_IMU su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 10.77
+                    },
+                    "uuid": "f9a116d2-808f-48b0-ab4b-49f0807620fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 27.5
+                    },
+                    "uuid": "183805c4-a7f5-42ae-bfc6-ff06f8a0b3b8"
+                },
+                {
+                    "description": "Segmento di J_SGP su F.Silkscreen",
+                    "pos": {
+                        "x": 67.12,
+                        "y": 27.5
+                    },
+                    "uuid": "b61ab66e-1338-48af-aca3-459e13dea9ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 8.8,
+                        "y": 18.12
+                    },
+                    "uuid": "3ae9585b-55d9-45da-aec0-854d17b59872"
+                },
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 8.88,
+                        "y": 11.77
+                    },
+                    "uuid": "e2708a62-6118-4788-93a2-693f4dab847f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 19.5
+                    },
+                    "uuid": "3cb00c80-29d5-4f94-a42c-22db067bcfd8"
+                },
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 6.12,
+                        "y": 11.77
+                    },
+                    "uuid": "990fafd7-9010-4eaa-8938-8e156a31102e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 6.12,
+                        "y": 19.5
+                    },
+                    "uuid": "00f8878b-5704-40f0-b83e-4b1fbaa4319a"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 19.5
+                    },
+                    "uuid": "3cb00c80-29d5-4f94-a42c-22db067bcfd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 19.5
+                    },
+                    "uuid": "3cb00c80-29d5-4f94-a42c-22db067bcfd8"
+                },
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 8.88,
+                        "y": 11.77
+                    },
+                    "uuid": "e2708a62-6118-4788-93a2-693f4dab847f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 8.8,
+                        "y": 13.04
+                    },
+                    "uuid": "1672d58f-5ef1-48f4-a6cb-72a756d51fa0"
+                },
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 8.88,
+                        "y": 11.77
+                    },
+                    "uuid": "e2708a62-6118-4788-93a2-693f4dab847f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 8.8,
+                        "y": 15.58
+                    },
+                    "uuid": "d605a9b5-c095-4dba-b203-1781a86b5c22"
+                },
+                {
+                    "description": "Segmento di J_BTN su F.Silkscreen",
+                    "pos": {
+                        "x": 8.88,
+                        "y": 11.77
+                    },
+                    "uuid": "e2708a62-6118-4788-93a2-693f4dab847f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 26.12,
+                        "y": 11.77
+                    },
+                    "uuid": "6857736c-f541-44c2-8e0a-dbe96d1a85eb"
+                },
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 19.5
+                    },
+                    "uuid": "8260cb6f-13bb-489a-b09e-713446317706"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 19.5
+                    },
+                    "uuid": "8260cb6f-13bb-489a-b09e-713446317706"
+                },
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 26.12,
+                        "y": 19.5
+                    },
+                    "uuid": "b55b34b9-c788-43b3-b565-3daba899a377"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 19.5
+                    },
+                    "uuid": "8260cb6f-13bb-489a-b09e-713446317706"
+                },
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 28.88,
+                        "y": 11.77
+                    },
+                    "uuid": "d672f00d-fd49-4887-a313-a20983652c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 28.8,
+                        "y": 13.04
+                    },
+                    "uuid": "1cecfaa6-6b95-475c-8e32-dd7e3bd4208b"
+                },
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 28.88,
+                        "y": 11.77
+                    },
+                    "uuid": "d672f00d-fd49-4887-a313-a20983652c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 28.8,
+                        "y": 15.58
+                    },
+                    "uuid": "91ea6237-af5e-480b-9439-1220f6c54ae0"
+                },
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 28.88,
+                        "y": 11.77
+                    },
+                    "uuid": "d672f00d-fd49-4887-a313-a20983652c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 28.8,
+                        "y": 18.12
+                    },
+                    "uuid": "45e4c6ad-ea52-4a2a-9384-06f137f5f319"
+                },
+                {
+                    "description": "Segmento di J_CAM su F.Silkscreen",
+                    "pos": {
+                        "x": 28.88,
+                        "y": 11.77
+                    },
+                    "uuid": "d672f00d-fd49-4887-a313-a20983652c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'R 330' su F.Silkscreen",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 46.0625
+                    },
+                    "uuid": "797ebd81-4c79-4f85-8da9-0266c71dd7c2"
+                },
+                {
+                    "description": "Piazzola 1 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e048d6f8-c17c-4c15-8a9b-8b410922e443"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'R 330' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 46.0625
+                    },
+                    "uuid": "a6f19e9e-4581-4eb3-9e7b-16789c809229"
+                },
+                {
+                    "description": "Piazzola 1 [CHG_PROG] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 46.4125
+                    },
+                    "uuid": "e0c418a1-a7c8-49dd-920a-5f75c63da447"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'MCP73831' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 45.2
+                    },
+                    "uuid": "316b15c2-ccf8-42fb-9b1c-866edcd5c0a5"
+                },
+                {
+                    "description": "Piazzola 2 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "af9ae7b5-23a1-480f-8d8c-ba6491f5fa01"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'MCP73831' su F.Silkscreen",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 45.2
+                    },
+                    "uuid": "316b15c2-ccf8-42fb-9b1c-866edcd5c0a5"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "8d327427-524d-4609-bbfb-f826e169839b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'CHG' su F.Silkscreen",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 50.5
+                    },
+                    "uuid": "7adf1051-09cc-448f-8ff5-e17cbf5d9f95"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 52.0
+                    },
+                    "uuid": "3be944d3-53ef-477e-81ef-ae1a1300527c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Testo C.S. 'CHG' su F.Silkscreen",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 50.5
+                    },
+                    "uuid": "7adf1051-09cc-448f-8ff5-e17cbf5d9f95"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 5.166726,
+                        "y": 50.833274
+                    },
+                    "uuid": "caef630a-7336-4f82-a980-908b9bd1d35f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 52.5
+                    },
+                    "uuid": "701b630b-a952-4956-9a06-825348583849"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 52.0
+                    },
+                    "uuid": "3be944d3-53ef-477e-81ef-ae1a1300527c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di U_CHG su F.Silkscreen",
+                    "pos": {
+                        "x": 6.59,
+                        "y": 44.36
+                    },
+                    "uuid": "b7cacde6-25ae-4f10-8c4c-f83202b883fb"
+                },
+                {
+                    "description": "Piazzola 2 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "af9ae7b5-23a1-480f-8d8c-ba6491f5fa01"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di U_CHG su F.Silkscreen",
+                    "pos": {
+                        "x": 8.41,
+                        "y": 44.31
+                    },
+                    "uuid": "61213b20-18f7-45f3-b14d-e63f9e7cbdd9"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "8d327427-524d-4609-bbfb-f826e169839b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di U_CHG su F.Silkscreen",
+                    "pos": {
+                        "x": 8.41,
+                        "y": 44.36
+                    },
+                    "uuid": "cfc3f394-fd85-40c7-8376-2851fcfc6a3d"
+                },
+                {
+                    "description": "Piazzola 2 [GND] di R_PROG su F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "8d327427-524d-4609-bbfb-f826e169839b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di U_CHG su F.Silkscreen",
+                    "pos": {
+                        "x": 8.41,
+                        "y": 44.36
+                    },
+                    "uuid": "cfc3f394-fd85-40c7-8376-2851fcfc6a3d"
+                },
+                {
+                    "description": "Piazzola 2 [CHRG_STAT] di R_FULL su F.Cu",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 44.5875
+                    },
+                    "uuid": "af9ae7b5-23a1-480f-8d8c-ba6491f5fa01"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 2.5,
+                        "y": 52.5
+                    },
+                    "uuid": "aed4e89e-342d-42e1-ae42-0aa996ae0d37"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 2.35,
+                        "y": 52.0
+                    },
+                    "uuid": "77303dfd-6da6-488c-8bab-bbe01d8ddc99"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 2.5,
+                        "y": 52.5
+                    },
+                    "uuid": "aed4e89e-342d-42e1-ae42-0aa996ae0d37"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 2.833274,
+                        "y": 50.833274
+                    },
+                    "uuid": "4b9e6195-b828-45ab-95db-4e3cfd06c970"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 2.5,
+                        "y": 52.5
+                    },
+                    "uuid": "aed4e89e-342d-42e1-ae42-0aa996ae0d37"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 52.0
+                    },
+                    "uuid": "3be944d3-53ef-477e-81ef-ae1a1300527c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 52.5
+                    },
+                    "uuid": "13668656-5997-4978-bd2a-5bea88e103ab"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH4",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 52.0
+                    },
+                    "uuid": "d2617bae-1955-4fbd-8790-6d08da2c0923"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 37.0
+                    },
+                    "uuid": "a7af108b-1b0f-4b28-8fea-29cb97466c08"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH4",
+                    "pos": {
+                        "x": 70.35,
+                        "y": 52.0
+                    },
+                    "uuid": "c1f8fe3a-e43a-434b-8875-d009a101422e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento su F.Silkscreen",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 37.0
+                    },
+                    "uuid": "a7af108b-1b0f-4b28-8fea-29cb97466c08"
+                },
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di MH4",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 52.0
+                    },
+                    "uuid": "d2617bae-1955-4fbd-8790-6d08da2c0923"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

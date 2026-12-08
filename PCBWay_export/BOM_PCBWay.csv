@@ -1,0 +1,22 @@
+Comment,Designator,Footprint,Quantity,Mount Type,Manufacturer Part Number,Manufacturer
+Cap 100nF 50V X7R 0805,C1,C_0805_2012Metric,1,SMD,CL21B104KBCNNNC,Samsung
+Cap 100nF 50V X7R 0603,C_BAT,C_0603_1608Metric,1,SMD,CL10B104KB8NNNC,Samsung
+Cap 1uF 10V X5R 0805,"C_REG, C_VDD",C_0805_2012Metric,2,SMD,CL21A105KAQNNNE,Samsung
+LED red 0805 (charge),D_CHG,LED_0805_2012Metric,1,SMD,LTST-C170KRKT,Lite-On
+LED green 0805 (full),D_FULL,LED_0805_2012Metric,1,SMD,LTST-C170KGKT,Lite-On
+"I2C multiplexer 8-ch, TSSOP-24",IC1,TSSOP-24_4.4x7.8mm_P0.65mm,1,SMD,TCA9548APWR,Texas Instruments
+Res 100k 1% 0603,"R_BAT1, R_BAT2",R_0603_1608Metric,2,SMD,RC0603FR-07100KL,Yageo
+Res 330R 1% 0805,"R_CHG, R_FULL",R_0805_2012Metric,2,SMD,RC0805FR-07330RL,Yageo
+Res 2k 1% 0805 (charge current set),R_PROG,R_0805_2012Metric,1,SMD,RC0805FR-072KL,Yageo
+Slide switch SPDT SMD (PCM12),SW_PWR,SW_SPDT_PCM12,1,SMD,PCM12SMTR,C&K
+Li-Po charger 4.2V SOT-23-5 (MUST be -2 suffix = 4.2V),U_CHG,SOT-23-5,1,SMD,MCP73831T-2ACI/OT,Microchip
+Haptic driver VSSOP-10 (DGS),U_HAP,MSOP-10_3x3mm_P0.5mm,1,SMD,DRV2605LDGSR,Texas Instruments
+LDO 3.3V 600mA SOT-23-5 (pin4=NC tied to GND on PCB; NO ADJ versions),U_REG,SOT-23-5,1,SMD,AP2112K-3.3TRG1,Diodes Incorporated
+Conn JST-PH 2P vertical (BAT+ = pin 1),J_BAT,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,1,THT,B2B-PH-K-S(LF)(SN),JST
+Pin header 1x02 2.54mm vertical,"J_MOT, J_SPK",PinHeader_1x02_P2.54mm_Vertical,2,THT,TSW-102-07-G-S,Samtec
+Pin header 1x03 2.54mm vertical,J_MIC,PinHeader_1x03_P2.54mm_Vertical,1,THT,TSW-103-07-G-S,Samtec
+Pin header 1x04 2.54mm vertical,"J_BTN, J_CAM, J_OLED, J_SHT, J_SGP",PinHeader_1x04_P2.54mm_Vertical,5,THT,TSW-104-07-G-S,Samtec
+Pin header 1x06 2.54mm vertical,J_IMU,PinHeader_1x06_P2.54mm_Vertical,1,THT,TSW-106-07-G-S,Samtec
+Pin header 2x04 2.54mm vertical,J_PWR,PinHeader_2x04_P2.54mm_Vertical,1,THT,TSW-204-07-G-D,Samtec
+Pin header 2x05 2.54mm vertical,J_UNO,PinHeader_2x05_P2.54mm_Vertical,1,THT,TSW-210-07-G-D,Samtec
+Pin header 1x01 2.54mm vertical (VBAT sense -> Arduino A1),J_VBAT,PinHeader_1x01_P2.54mm_Vertical,1,THT,TSW-101-07-G-S,Samtec

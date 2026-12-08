@@ -1,0 +1,21 @@
+# --- lock / backup / temporanei (lavoro locale, non pubblicare) ---
+*.lck
+*.bak
+*.pre_*
+*.FCBak
+*.with_temp_bak
+*.pyc
+__pycache__/
+.history/
+logs/
+*.log
+progress*.log
+
+# --- preferenze locali di KiCad (stato UI, non necessarie) ---
+*.kicad_prl
+
+# --- file generati da tool esterni, riproducibili ---
+*.dsn
+*.ses
+freerouting.jar
+DRC.rpt
