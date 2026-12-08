@@ -91,13 +91,13 @@ Sensor and vision data are fused and presented through three complementary outpu
 1. **Capture** — arecord streams the USB microphone straight from ALSA at 48 kHz. No extra buffering, no PulseAudio in the capture path.
 2. **Voice Activity Detection** — a custom, adaptive VAD watches RMS against a running noise floor, so it opens and closes utterances robustly even with background noise.
 3. **Wake word** — fuzzy matching on "SENSE" works with accents, mumbling and partial recognitions. After a successful wake, a 12-second follow-up window opens: you can keep talking without repeating the wake word, Alexa-style.
-4. **ASR** — Whisper transcribes the utterance locally.
-5. **LLM** — the local qwen2.5-1.5b model answers by default; with cloud mode enabled, Gemini answers instead and the local model takes over automatically on any failure. The conversation history is continuously cleaned so garbage transcripts never pollute the context.
+4. **ASR** — Vosk transcribes *in streaming* while you are still speaking, so the wake word shows up on the partial results and the acceptance beep fires mid-sentence; when Vosk comes up empty, Whisper `tiny` runs as a safety net.
+5. **LLM** — with a cloud key the answer comes from Gemini (first token in 0.5–0.8 s) and llama.cpp + Qwen2.5-1.5B takes over automatically on any failure; without a key the whole brain runs on-device. The conversation history is continuously cleaned so garbage transcripts never pollute the context.
 6. **TTS + playback** — Piper synthesizes Italian speech, streamed chunk-by-chunk to the Bluetooth speaker through PipeWire, so audio starts before the whole sentence is generated.
 
-**Conversation design:** saying "STOP" (or "ZITTO") halts the response immediately — a stop event and a turn ID cancel the streaming player, the TTS process and the LLM request mid-flight — while anything else you say during a response is transcribed and discarded, so it never blocks the turn. The agent also has a written personality in its system prompt: its name, its tone, its rules, always answering in Italian.
+**Conversation design:** saying "STOP" (or "ZITTO") halts the response immediately — a stop event and a turn ID cancel the streaming player, the TTS process and the LLM request mid-flight. The stop is enforced at socket level (the SSE connection is killed, so even a slow first token cannot keep the turn busy) and no fallback request is ever started after a stop, so an interrupted answer never leaves a ghost model running at 100 % CPU. Anything else you say during a response is transcribed and discarded, so it never blocks the turn. The agent also has a written personality in its system prompt: its name, its tone, its rules, always answering in Italian.
 
-**Latency:** the first working version needed ~98 seconds per answer; after pipeline optimization it dropped to 8.6–11.1 seconds, and with the cloud LLM the first token arrives in 0.5–0.8 seconds. The wins came from loading Piper in parallel with ASR, streaming TTS chunk-by-chunk, pre-loading Whisper at boot, and keeping the microphone open (half-duplex muting instead of restarting it) between turns.
+**Latency:** the first working version needed ~98 seconds per answer; after pipeline optimization it dropped to 8.6–11.1 seconds, and with the cloud LLM the first token arrives in 0.5–0.8 seconds and the first audible sentence in about 1–2 seconds. The wins came from loading Piper in parallel with ASR, streaming TTS chunk-by-chunk, pre-loading Whisper and Vosk at boot, keeping the microphone open (half-duplex muting instead of restarting it) between turns, and — the last fix — killing the LLM connection on stop.
 
 Everything is designed to remain useful without cloud connectivity: local processing first, cloud as an enhancement.
 
@@ -154,14 +154,16 @@ SENSE v0.1 is currently progressing through the following stages:
 - Full voice pipeline on the UNO Q: capture → VAD → wake word → ASR → LLM → TTS → Bluetooth playback.
 - Wake word "SENSE" with follow-up window, stop command, agent personality, echo-safe half-duplex audio.
 - Hybrid local/cloud LLM with automatic fallback.
-- OLED UI, Fusion enclosure, sensor suite.
+- Boot-to-listening in seconds via a systemd user service, with the Bluetooth speaker coming up as the default sink (WirePlumber `main-embedded` profile).
+- Stop hardened at socket level: no blocked turns, no ghost fallback requests.
+- OLED UI, Fusion enclosure, sensor suite, custom PCB (DRC-clean, Gerbers exported).
 
 **In progress**
-- Bluetooth connection supervisor (automatic reconnection + sink selection) for rock-solid speaker pairing.
 - Latency round two: reducing ASR and time-to-first-audio.
+- Bluetooth session hardening: one persistent connection, no reconnect loops with speakers that announce their own status.
 
 **Next**
-- Custom PCB carrier, enclosure refinement, and the first fully functional prototype.
+- Enclosure refinement, PCB assembly, and the first fully functional prototype.
 
 [immagine: dev status image.png]
 
@@ -175,4 +177,19 @@ SENSE is intended to become more than a wearable sensor — it is a compact AI c
 
 SENSE v0.1 is more than a wearable gadget — it's an exploration of how artificial intelligence, industrial design, and embedded electronics can come together in a compact everyday product.
 
-The next stages will focus on refining the enclosure, designing the custom PCB, and bringing the first fully functional prototype to life using Autodesk Fusion, Arduino UNO Q, and PCBWay.
+The next stages will focus on refining the enclosure, assembling the custom PCB, and bringing the first fully functional prototype to life using Autodesk Fusion, Arduino UNO Q, and PCBWay.
+
+---
+
+## [Code]
+
+The whole project is open source (MIT license):
+
+**[github.com/SENSE-Project-official/SENSE-V01](https://github.com/SENSE-Project-official/SENSE-V01)**
+
+It contains:
+
+- the **STM32 firmware** (OLED UI, sensors, buttons, piezo, UDP link to Linux),
+- the complete **Python voice server** — `sense_server.py`, the entire pipeline in a single file,
+- the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp),
+- the **KiCad project** with production Gerbers, the **Fusion/STL** enclosure sources and the **G-code** ready to print.
