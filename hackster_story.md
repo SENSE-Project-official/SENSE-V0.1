@@ -126,10 +126,6 @@ The entire assembly is designed to be manufacturable using 3D printing for proto
 
 3D Model For SENSE
 
-[immagine: image.png]
-
-PCB For SENSE
-
 ---
 
 ## [AI + Human interaction]
@@ -156,14 +152,14 @@ SENSE v0.1 is currently progressing through the following stages:
 - Hybrid local/cloud LLM with automatic fallback.
 - Boot-to-listening in seconds via a systemd user service, with the Bluetooth speaker coming up as the default sink (WirePlumber `main-embedded` profile).
 - Stop hardened at socket level: no blocked turns, no ghost fallback requests.
-- OLED UI, Fusion enclosure, sensor suite, custom PCB (DRC-clean, Gerbers exported).
+- OLED UI, Fusion enclosure, sensor suite.
 
 **In progress**
 - Latency round two: reducing ASR and time-to-first-audio.
 - Bluetooth session hardening: one persistent connection, no reconnect loops with speakers that announce their own status.
 
 **Next**
-- Enclosure refinement, PCB assembly, and the first fully functional prototype.
+- Enclosure refinement and the first fully functional prototype.
 
 [immagine: dev status image.png]
 
@@ -177,7 +173,7 @@ SENSE is intended to become more than a wearable sensor — it is a compact AI c
 
 SENSE v0.1 is more than a wearable gadget — it's an exploration of how artificial intelligence, industrial design, and embedded electronics can come together in a compact everyday product.
 
-The next stages will focus on refining the enclosure, assembling the custom PCB, and bringing the first fully functional prototype to life using Autodesk Fusion, Arduino UNO Q, and PCBWay.
+The next stages will focus on refining the enclosure and bringing the first fully functional prototype to life using Autodesk Fusion and Arduino UNO Q.
 
 ---
 
@@ -193,4 +189,4 @@ It contains:
 - the complete **Python voice server** — `sense_server.py`, the entire pipeline in a single file,
 - the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp).
 
-The hardware design files (KiCad PCB, Fusion enclosure, STL and G-code) are kept separate from the repository.
+The hardware design files are kept outside of this repository.
