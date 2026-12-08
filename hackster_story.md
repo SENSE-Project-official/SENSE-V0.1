@@ -191,5 +191,6 @@ It contains:
 
 - the **STM32 firmware** (OLED UI, sensors, buttons, piezo, UDP link to Linux),
 - the complete **Python voice server** — `sense_server.py`, the entire pipeline in a single file,
-- the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp),
-- the **KiCad project** with production Gerbers, the **Fusion/STL** enclosure sources and the **G-code** ready to print.
+- the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp).
+
+The hardware design files (KiCad PCB, Fusion enclosure, STL and G-code) are kept separate from the repository.

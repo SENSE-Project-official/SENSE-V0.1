@@ -70,32 +70,29 @@ The wins came from loading Piper in parallel with ASR, streaming TTS chunk-by-ch
 ## Repository layout
 
 ```
-SENSE V01/
-├── firmware/
-│   └── SENSE_V02/          STM32 sketch: OLED, sensors, buttons, piezo, UDP link
+SENSE-V01/
+├── firmware/SENSE_V02/   STM32 sketch: OLED UI, sensors, buttons, piezo, UDP link
 ├── server/
-│   ├── sense_server.py     the whole voice pipeline (wake → ASR → LLM → TTS → BT)
-│   ├── sense.service       systemd user unit (starts at boot)
-│   ├── install1.sh … 3.sh  setup scripts (models, piper, whisper, llama.cpp)
-│   └── README.md           install & run instructions
-├── *.kicad_pro / _pcb      SENSE V01 & V02 board (KiCad 9)
-├── PCBWay_export/          production Gerbers + drill files
-├── STL/  GCODE/  *.3mf     3D-printable enclosure (designed in Fusion)
-├── *.FCStd                 Autodesk Fusion source files
-└── hackster_story.md       the full project story
+│   ├── sense_server.py   the whole voice pipeline (wake → ASR → LLM → TTS → BT)
+│   ├── sense.service     systemd user unit (starts at boot)
+│   ├── install1.sh … 3.sh setup scripts (llama.cpp, models, Piper, Whisper)
+│   └── README.md         install & run instructions
+├── hackster_story.md     the full project story
+└── SENSE_V02_*.png       renders
 ```
+
+> Hardware design files (KiCad PCB, Fusion sources, STL/G-code for the enclosure) are kept out of this repository — this repo is the software that makes SENSE talk.
 
 ---
 
 ## Hardware
 
 - **Arduino UNO Q (ABX00162)** — Qualcomm QRB2210 application processor running Linux + STM32U585 real-time microcontroller.
-- **Custom PCB (SENSE_V02)** — designed in KiCad, DRC-clean, exported for production.
 - **USB microphone** — capture opened directly on ALSA (`hw:V8S,0`) for minimum latency.
 - **Generic Bluetooth speaker** — A2DP output over BlueZ/PipeWire with automatic reconnection.
 - **1.3" SH1107 OLED (128×64)** — visual interface driven by the STM32 side.
 - **LSM6DSO 6-axis IMU · SHT41 temp/humidity · SGP41 air quality · USB camera · LRA haptic motor · Li-Po battery** — sensing & feedback layer.
-- **Enclosure designed in Autodesk Fusion** — parametric, M3 standoffs, battery compartment, camera mount, USB-C docking, lanyard attachment.
+- **Custom PCB + 3D-printed enclosure** — designed in KiCad and Autodesk Fusion (files available on request).
 
 ---
 
@@ -109,7 +106,7 @@ bash server/install2.sh        # llama.cpp + GGUF model + Piper + Whisper
 bash server/install3.sh        # fixes for piper asset + whisper install
 
 # 2. put your Gemini key (optional, cloud mode)
-mkdir -p ~/.gemini_key_dir && echo "YOUR_KEY" > ~/sense/.gemini_key
+echo "YOUR_KEY" > ~/sense/.gemini_key
 
 # 3. install the voice server as a boot service
 mkdir -p ~/.config/systemd/user
@@ -129,7 +126,7 @@ Then just say **"SENSE"**.
 
 The Bluetooth speaker announces *"Connected / Disconnected"* from firmware, so reconnection loops must be avoided. Two things make audio deterministic on this board:
 
-1. WirePlumber runs with the **`main-embedded`** profile (`systemd` drop-in), which disables logind seat monitoring — otherwise a seat state of `online` instead of `active` prevents A2DP endpoints from being registered and the speaker is stolen by the desktop session.
+1. WirePlumber runs with the **`main-embedded`** profile (systemd drop-in), which disables logind seat monitoring — otherwise a seat state of `online` instead of `active` prevents A2DP endpoints from being registered and the speaker is stolen by the desktop session.
 2. The desktop session's WirePlumber unit is masked so only one audio policy manager owns the Bluetooth adapter.
 
 ---

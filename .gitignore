@@ -1,4 +1,44 @@
-# --- lock / backup / temporanei (lavoro locale, non pubblicare) ---
+# ============================================================
+# SENSE — repo snella: solo firmware, server e documentazione.
+# Hardware (KiCad/Gerber/STL/G/CAD), script di fix e diagnostica
+# restano sul disco ma NON vengono pubblicati.
+# ============================================================
+
+# --- hardware: PCB, enclosure, produzione ---
+*.kicad_pcb
+*.kicad_pro
+*.kicad_sch
+*.kicad_prl
+*.kicad_dru
+*_drc*.json
+PCBWay_export/
+GCODE/
+STL/
+*.step
+*.stp
+*.stl
+*.3mf
+*.FCStd
+
+# --- immagini di render/preview del CAD (restano solo quelle del README) ---
+SENSE_V01_preview.png
+SENSE_V02_preview.png
+SENSE_V02_render_v3.png
+SENSE_V02_autorouted.png
+SENSE_V02_unrouted.png
+
+# --- script di fix / diagnostica / generazione PCB (non necessari) ---
+fix_stage*.py
+inspect_*.py
+parse_drc*.py
+silk_fix*.py
+generate_pcb*.py
+check_nets*.py
+dump_bom.py
+gen_release.py
+scratch_audit.py
+
+# --- lock / backup / temporanei ---
 *.lck
 *.bak
 *.pre_*
@@ -10,9 +50,6 @@ __pycache__/
 logs/
 *.log
 progress*.log
-
-# --- preferenze locali di KiCad (stato UI, non necessarie) ---
-*.kicad_prl
 
 # --- file generati da tool esterni, riproducibili ---
 *.dsn
