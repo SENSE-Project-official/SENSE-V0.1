@@ -74,7 +74,7 @@ The wins came from loading Piper in parallel with ASR, streaming TTS chunk-by-ch
 ## Repository layout
 
 ```
-SENSE-V01/
+SENSE-V0.1/
 ├── firmware/SENSE_V02/   STM32 sketch: OLED UI, sensors, buttons, piezo, UDP link
 ├── server/
 │   ├── sense_server.py   the whole voice pipeline (wake → ASR → LLM → TTS → BT)

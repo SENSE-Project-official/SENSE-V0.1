@@ -145,7 +145,7 @@ The next stages will focus on integrating the sensor suite, the display and an e
 
 The whole project is open source (MIT license):
 
-**[github.com/SENSE-Project-official/SENSE-V01](https://github.com/SENSE-Project-official/SENSE-V01)**
+**[github.com/SENSE-Project-official/SENSE-V0.1](https://github.com/SENSE-Project-official/SENSE-V0.1)**
 
 It contains:
 
