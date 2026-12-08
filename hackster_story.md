@@ -122,10 +122,6 @@ Current mechanical features include:
 
 The entire assembly is designed to be manufacturable using 3D printing for prototyping and adaptable for future injection molding.
 
-[immagine: Screenshot 2026-10-03 221146.png]
-
-3D Model For SENSE
-
 ---
 
 ## [AI + Human interaction]
@@ -160,8 +156,6 @@ SENSE v0.1 is currently progressing through the following stages:
 
 **Next**
 - Enclosure refinement and the first fully functional prototype.
-
-[immagine: dev status image.png]
 
 **The vision**
 
