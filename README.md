@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="immagini_progetto/logo.png" alt="SENSE logo" width="150">
+</p>
+
 # SENSE v0.1
 
 **A conversational AI companion for the Arduino UNO Q — wake word, Italian voice, hybrid local/cloud brain.**
@@ -5,7 +9,7 @@
 You say *"SENSE"*, ask anything in Italian, and the device answers out loud through a Bluetooth speaker — like a small, private Alexa that can run its brain fully on-device when you want it to.
 
 <p align="center">
-  <img src="SENSE_V02_render.png" alt="SENSE v0.1 render" width="480">
+  <img src="immagini_progetto/progetto_su_tavolo.jpeg" alt="SENSE v0.1 setup: USB microphone, Arduino UNO Q, USB-C hub and Bluetooth speaker" width="760">
 </p>
 
 ---
@@ -78,7 +82,7 @@ SENSE-V01/
 │   ├── install1.sh … 3.sh setup scripts (llama.cpp, models, Piper, Whisper)
 │   └── README.md         install & run instructions
 ├── hackster_story.md     the full project story
-└── SENSE_V02_*.png       renders
+└── immagini_progetto/    logo and cover image
 ```
 
 > Hardware design files (KiCad PCB, Fusion sources, STL/G-code for the enclosure) are kept out of this repository — this repo is the software that makes SENSE talk.

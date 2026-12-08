@@ -26,6 +26,11 @@ SENSE_V02_preview.png
 SENSE_V02_render_v3.png
 SENSE_V02_autorouted.png
 SENSE_V02_unrouted.png
+SENSE_V02_render.png
+SENSE_V02_final.png
+
+# --- immagini generate di prova (non pubblicate) ---
+Gemini_Generated_Image_*
 
 # --- script di fix / diagnostica / generazione PCB (non necessari) ---
 fix_stage*.py
