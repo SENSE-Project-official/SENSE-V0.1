@@ -43,6 +43,7 @@ check_nets*.py
 dump_bom.py
 gen_release.py
 scratch_audit.py
+SENSE_UNOQ_Case_gen.py
 
 # --- sketch di test: non parte del firmware rilasciato ---
 firmware/MIC_AI_TEST/
