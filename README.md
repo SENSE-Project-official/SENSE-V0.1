@@ -21,7 +21,7 @@ Most voice assistants are black boxes: they live in the cloud, they only speak a
 - **Runs fully on-device** — local wake word, local speech recognition, local language model, local speech synthesis.
 - **Optional cloud brain** — one environment variable switches to a cloud LLM, with *automatic* fallback to the local model if the connection drops.
 - **Native Italian voice** — the assistant thinks and speaks Italian, not "English AI translated on the fly".
-- **Real product feel, not a breadboard demo** — OLED interface, personality, wake word, stop command, and latency low enough to feel like a conversation.
+- **Real product feel, not a breadboard demo** — a written personality, a wake word, a stop command, and latency low enough to feel like a conversation.
 
 ---
 
@@ -85,18 +85,21 @@ SENSE-V0.1/
 └── immagini_progetto/    logo and cover image
 ```
 
-> Hardware design files (KiCad PCB, Fusion sources, STL/G-code for the enclosure) are kept out of this repository — this repo is the software that makes SENSE talk.
+> Hardware design files are kept out of this repository — this repo is the software that makes SENSE talk.
 
 ---
 
 ## Hardware
 
+Everything v0.1 actually runs on — the bench setup in the photo above:
+
 - **Arduino UNO Q (ABX00162)** — Qualcomm QRB2210 application processor running Linux + STM32U585 real-time microcontroller.
 - **USB microphone** — capture opened directly on ALSA (`hw:V8S,0`) for minimum latency.
 - **Generic Bluetooth speaker** — A2DP output over BlueZ/PipeWire with automatic reconnection.
-- **1.3" SH1107 OLED (128×64)** — visual interface driven by the STM32 side.
-- **LSM6DSO 6-axis IMU · SHT41 temp/humidity · SGP41 air quality · USB camera · LRA haptic motor · Li-Po battery** — sensing & feedback layer.
-- **Custom PCB + 3D-printed enclosure** — designed in KiCad and Autodesk Fusion (files available on request).
+- **Monitor** — the display used during the development session.
+- **USB-C hub** — power and peripherals connected to the board.
+
+The STM32 firmware also ships the drivers for the OLED display, the sensor suite, the buttons and the piezo: they light up as soon as they are wired in for the next revision.
 
 ---
 
