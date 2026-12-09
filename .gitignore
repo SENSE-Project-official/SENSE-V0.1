@@ -32,6 +32,13 @@ SENSE_V02_final.png
 # --- immagini generate di prova (non pubblicate) ---
 Gemini_Generated_Image_*
 logo_onde_backup.png
+immagini_progetto/schema.jpeg
+immagini_progetto/schema.webp
+
+# --- file CAD / sorgenti di disegno (restano sul disco) ---
+SENSE_UNOQ.f3d
+SENSE_UNOQ_Case_gen.py
+schema_connessioni_gen.py
 
 # --- script di fix / diagnostica / generazione PCB (non necessari) ---
 fix_stage*.py
@@ -43,7 +50,6 @@ check_nets*.py
 dump_bom.py
 gen_release.py
 scratch_audit.py
-SENSE_UNOQ_Case_gen.py
 
 # --- sketch di test: non parte del firmware rilasciato ---
 firmware/MIC_AI_TEST/

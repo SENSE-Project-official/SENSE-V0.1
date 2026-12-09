@@ -72,6 +72,10 @@ Everything v0.1 needs to talk — nothing more:
 - **Hugging Face Model Library** — where the open models come from.
 - **PipeWire / BlueZ / WirePlumber** — the audio graph and Bluetooth stack.
 
+**Enclosure**
+
+- **Custom enclosure** — designed in Autodesk Fusion (`.f3d` and `.step` attached), 3D printed by **PCBWay** in PA12 nylon, sized to the official Arduino ABX00162 mounting holes.
+
 ---
 
 ## [How it works?]
@@ -153,4 +157,20 @@ It contains:
 - the complete **Python voice server** — `sense_server.py`, the entire pipeline in a single file,
 - the **systemd unit** and setup scripts (models, Piper, Whisper, llama.cpp).
 
-The hardware design files are kept outside of this repository.
+The hardware design files are kept outside of this repository (the enclosure CAD is attached to this project page).
+
+---
+
+## [Credits & licenses]
+
+The whole project is MIT licensed (see `LICENSE` in the repository). Third-party components are used under their own terms:
+
+- **Vosk** — Apache-2.0
+- **faster-whisper** — MIT
+- **Piper** — MIT
+- **llama.cpp** — MIT
+- **Qwen2.5-1.5B-Instruct** — Apache-2.0
+- **Google Gemini API** — Google Terms of Service
+- **Arduino UNO Q (ABX00162)** — © Arduino S.r.l., used under the Arduino trademark guidelines
+
+Models are downloaded from the Hugging Face Model Library at install time.

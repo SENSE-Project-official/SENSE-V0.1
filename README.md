@@ -138,6 +138,14 @@ The Bluetooth speaker announces *"Connected / Disconnected"* from firmware, so r
 
 ---
 
+## Schematics
+
+<p align="center">
+  <img src="immagini_progetto/schema_connessioni.png" alt="SENSE v0.1 connection diagram: USB microphone and monitor through a USB-C hub into the Arduino UNO Q, Bluetooth audio out" width="900">
+</p>
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
@@ -145,3 +153,15 @@ MIT — see [LICENSE](LICENSE).
 ## Credits
 
 Built on [Arduino UNO Q](https://docs.arduino.cc/hardware/uno-q/), [llama.cpp](https://github.com/ggml-org/llama.cpp), [Vosk](https://alphacephei.com/vosk/), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [Piper](https://github.com/rhasspy/piper), [Qwen2.5](https://huggingface.co/Qwen), and the Google Gemini API.
+
+Third-party components are used under their own licenses:
+
+| Component | License |
+|---|---|
+| [Vosk](https://github.com/alphacep/vosk-api) | Apache-2.0 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | MIT |
+| [Piper](https://github.com/rhasspy/piper) | MIT |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | MIT |
+| [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | Apache-2.0 |
+| [Google Gemini API](https://ai.google.dev/gemini-api/terms) | Google Terms of Service |
+| Arduino UNO Q (ABX00162) | © Arduino S.r.l. — used under the [Arduino trademark guidelines](https://www.arduino.cc/en/about/trademarks) |
